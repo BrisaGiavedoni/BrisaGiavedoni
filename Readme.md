@@ -29,7 +29,7 @@ Construyo **APIs Backend sólidas** (`Node.js`, `Express`, `PostgreSQL`) e **int
 
 - **🎓 Talently Lab · SkillUp Campus — Desarrolladora Backend (Node.js)** *(Sep 2026 – Nov 2026)*  
   API REST en `Node.js`, `Express`, `PostgreSQL` y `Sequelize` dentro de un equipo de 9 integrantes (PM, Backend, Frontend, UX/UI, Data, QA y Marketing).  
-  `express-validator` · `JWT & bcryptjs` · `Dashboard Metrics` · `Nodemailer` · `CORS & Render` → [Ver Repo](https://github.com/Talently-Lab/S2626-SkillUp-Campus) · [API Live](https://skillup-campus-api.onrender.com/health)
+  `express-validator` · `JWT & bcryptjs` · `Dashboard Metrics` · `Nodemailer` · `CORS & Render` → [Ver Repo](https://github.com/Talently-Lab/S2626-SkillUp-Campus) · [Código Backend](https://github.com/Talently-Lab/S2626-SkillUp-Campus/tree/main/backend)
 - **🚀 Proyecto Unlimited — Colaboración Full Stack** *(2026)*  
   Desarrollo colaborativo en equipo junto a `@jletelier1` con flujo profesional de Git y Pull Requests → [Repositorio privado](https://github.com/jletelier1/Unlimited)
 - **🚗 Hackathon Odoo 18 (UBIAR) — Módulo de Estacionamiento** *(2025)*  
@@ -74,12 +74,12 @@ Construyo **APIs Backend sólidas** (`Node.js`, `Express`, `PostgreSQL`) e **int
 | Proyecto | Qué resuelve | Tech Stack | Enlaces |
 |---|---|---|---|
 | **💜 Brisa.dev (CV Dinámico)** | Portfolio estilo Bento Workspace en tonos violetas con buscador `Ctrl+K`, DevLog y sincronización diaria automática en GitHub. | `Astro` `Tailwind` `GitHub Actions` | [🌐 En vivo](https://brisa-cv.vercel.app/) · [📂 Repo](https://github.com/BrisaGiavedoni/brisa-cv) |
-| **🎓 SkillUp Campus (Talently Lab)** | MVP EdTech desarrollado en equipo de 9 personas. Backend de autenticación segura, validaciones, métricas admin y emails automáticos. | `Node.js` `Express` `PostgreSQL` `Sequelize` `JWT` | [⚡ API](https://skillup-campus-api.onrender.com/health) · [📂 Repo](https://github.com/Talently-Lab/S2626-SkillUp-Campus) |
+| **🎓 SkillUp Campus (Talently Lab)** | MVP EdTech desarrollado en equipo de 9 personas. Backend de autenticación segura, validaciones, métricas admin y emails automáticos. | `Node.js` `Express` `PostgreSQL` `Sequelize` `JWT` | [⚙️ Backend](https://github.com/Talently-Lab/S2626-SkillUp-Campus/tree/main/backend) · [📂 Repo](https://github.com/Talently-Lab/S2626-SkillUp-Campus) |
 | **🚀 Unlimited** | Proyecto colaborativo Full Stack desarrollado en equipo con flujo profesional de ramas y Pull Requests. | `JavaScript` `Full Stack` `Git` | [🔒 Repo privado](https://github.com/jletelier1/Unlimited) |
 | **🧘 Le Max Pilates** | Sitio web responsive mobile-first con Framer Motion, modo oscuro dinámico, integración con Instagram y SEO local. | `React` `Vite` `Framer Motion` `MUI` | [🌐 Demo](https://lemax-pilates.vercel.app/) · [📂 Repo](https://github.com/BrisaGiavedoni/Lemax_pilates) |
 | **🐾 ADAPets** | Aplicación web de adopción de mascotas con componentes reutilizables en React y diseño 100% responsivo. | `React` `JavaScript` `CSS3` | [📂 Repo](https://github.com/BrisaGiavedoni/ADAPets) |
 | **🚗 Módulo Odoo 18 (Hackathon)** | Gestión operativa de estacionamientos en Odoo 18: movimientos, disponibilidad de plazas, mensualidades, vistas XML y ACL. | `Python` `Odoo 18` `XML` `ORM` | [📂 Repo](https://github.com/BrisaGiavedoni/modulo-estacionamiento-odoo18) |
-| **💄 Chulita's Page** | Landing interactiva responsive construida con arquitectura de componentes moderna. | `React` `Vite` `CSS Modular` | [🌐 Demo](https://chulita-s-page.vercel.app/) · [📂 Repo](https://github.com/BrisaGiavedoni/Chulita-s-Page) |
+| **💄 Chulita's Page** | Landing interactiva responsive construida con arquitectura de componentes moderna. | `React` `Vite` `CSS Modular` | [📂 Repo](https://github.com/BrisaGiavedoni/Chulita-s-Page) |
 
 ---
 
