@@ -89,7 +89,7 @@ Construyo **APIs Backend sólidas** (`Node.js`, `Express`, `PostgreSQL`) e **int
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=BrisaGiavedoni&theme=tokyonight&ring=A855F7&fire=E879F9&currStreakLabel=C084FC&hide_border=true&locale=es&date_format=j%20M%5B%20Y%5D)](https://github.com/BrisaGiavedoni)
 
-[![Gráfico de actividad de Brisa](https://github-readme-activity-graph.vercel.app/graph?username=BrisaGiavedoni&bg_color=090612&color=d8ccf0&line=a855f7&point=e879f9&area=true&area_color=7c3aed&hide_border=true)](https://github.com/BrisaGiavedoni)
+[![Resumen de actividad de Brisa](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BrisaGiavedoni&theme=tokyonight)](https://github.com/BrisaGiavedoni)
 
 </div>
 
